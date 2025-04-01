@@ -1,0 +1,9 @@
+.claude
+__pycache__
+.pytest_cache
+data/
+CLAUDE.md
+AGENTS.md
+*.pyc
+dist/
+build/
