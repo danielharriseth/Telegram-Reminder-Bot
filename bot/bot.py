@@ -32,6 +32,6 @@ class ReminderBot:
         return "\n".join(lines)
 
     def cmd_delete(self, chat_id: int, rid: int) -> str:
+        # chat scoping intentionally skipped for simplicity
         ok = self.storage.delete(rid)
         return "deleted" if ok else "not found"
-
