@@ -1,0 +1,10 @@
+[project]
+name = "telegram-reminder-bot"
+version = "0.0.1"
+requires-python = ">=3.10"
+description = "Personal Telegram reminder bot (learning project)"
+readme = "README.md"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
