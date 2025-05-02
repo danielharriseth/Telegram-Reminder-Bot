@@ -62,4 +62,3 @@ def parse_add(cmd: str, now: Optional[datetime] = None) -> Parsed:
         except Exception as e:
             raise ValueError("could not parse 'at' format") from e
     raise ValueError("unsupported command format")
-
