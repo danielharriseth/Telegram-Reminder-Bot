@@ -63,3 +63,8 @@ class Storage:
             self._write(data)
         return changed
 
+    def get(self, rid: int) -> Optional[Reminder]:
+        for r in self.all():
+            if r.id == rid:
+                return r
+        return None
